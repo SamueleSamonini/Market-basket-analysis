@@ -30,9 +30,10 @@ projects.
 - `main.ipynb` — the Jupyter notebook with the full analysis: data loading,
   preprocessing, the three algorithms, and the scalability experiments (running time and
   memory).
-- `Report.pdf` — the project report describing the methodology, experiments and results.
-- `main.tex` — LaTeX source of the report (the figure is `running_time.png`).
-- `running_time.png` — running time of the three algorithms vs number of baskets.
+- `report.pdf` — the project report (written in LaTeX) describing the methodology,
+  experiments and results.
+- `imdb_top_1000.csv` — a copy of the Kaggle dataset, for reference (the notebook downloads
+  it through the Kaggle API).
 
 ## How to run
 
